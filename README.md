@@ -1,2 +1,9 @@
-# clinicalTrialMonitoring
-Repo houses a basic pipleline to fetch the data about ongoing and new clinical trials in US, and sends the subscribers the update in the form of a newsletter.
+## Working with the project:
+
+
+### Database:
+- DB Name: clinical_trials
+- DB Command: psql -U postgres -d clinical_trials
+- DB View Table: \dt
+- DB Describe Table: \d <table_name>
+- DB view data from the table: SELECT * FROM <table_name>
